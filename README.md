@@ -67,10 +67,10 @@ pnpm dev
 ## Demo 效果展示
 
 ### 数字地球
-![数字地球](assets/demo1.jpg)
+![数字地球](src/assets/demo1.jpg)
 
 ### 主界面
-![主界面](assets/demo2.jpg)
+![主界面](src/assets/demo2.jpg)
 
 ---
 
